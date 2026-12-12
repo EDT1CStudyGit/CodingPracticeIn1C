@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9dee400f-06d7-5e98-8498-3bebd7ce81ec">
+  <producedTypes>
+    <selectionType typeId="47a7fc4e-3e3b-562f-89d1-a02604615588" valueTypeId="6e4c355c-a260-518c-8b34-e09abdee3a0b"/>
+    <listType typeId="524f0623-52eb-5ad9-8efc-a70a61d702ab" valueTypeId="82ef2569-0f30-5352-8340-41481111e9e6"/>
+    <managerType typeId="1201237c-e8de-5cb5-81c0-9b7ff3974d8d" valueTypeId="8d8bfc87-8207-5b41-a887-bdc23c4181bd"/>
+    <recordSetType typeId="1dadbdb5-c01d-5c70-abe9-7cf78df2047b" valueTypeId="66ee1021-c923-5e23-9c85-8f70c191ffde"/>
+    <recordKeyType typeId="032eb73e-92b3-51b1-b4ec-f9d9a6c7369e" valueTypeId="4b95f8e6-0d97-53c7-b7a6-58bf9357fd52"/>
+    <recordType typeId="6a1e08a7-c6a7-503b-be88-aff05535e7a1" valueTypeId="de75b73f-2c2a-5b53-9afe-9f04a01badea"/>
+    <recordManagerType typeId="0b904804-5e6c-5f51-84c3-e35d2f89a6cf" valueTypeId="60df8511-cc0c-5953-a4b7-27eb31933d0d"/>
+  </producedTypes>
+  <name>ГрафикРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>График работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="cf7f78c6-7ec1-5420-969d-984998976576">
+    <name>Часы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Часы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="8ffae357-5a50-5ca9-9f82-a7e12d84b819">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="1a81168a-e8ae-5a30-bbdd-d996f1221068">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

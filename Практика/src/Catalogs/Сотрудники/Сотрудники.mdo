@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d8babd64-93e2-5b80-99e4-659ed5f32b9d">
+  <producedTypes>
+    <objectType typeId="706d191d-0636-558a-bb7e-a29aafaeefe3" valueTypeId="b8594e33-67b2-5498-a40b-2f1aa83a88c8"/>
+    <refType typeId="d53e25b9-c783-5e29-9bc6-0e0c3d8d7458" valueTypeId="3fb698ea-59e7-5728-bffe-c8a95ce0345a"/>
+    <selectionType typeId="cf530010-ed65-539c-96cb-9a6ae3832483" valueTypeId="a15136e6-8857-5678-986a-0b3e12490e31"/>
+    <listType typeId="e7025eda-ddc7-5efe-83ee-2d117270511c" valueTypeId="a38cdbf0-36a6-5f83-b2c5-e6ac893322a2"/>
+    <managerType typeId="fde51210-a91b-57d9-a52f-cbb32cc81276" valueTypeId="3e5a46dc-c298-5aa9-8271-4c1400616ca4"/>
+  </producedTypes>
+  <name>Сотрудники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Сотрудники.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Сотрудники.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>12</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="e3529c23-8780-5863-b0b5-115cd035623f">
+    <name>Подразделение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подразделение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Подразделения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+</mdclass:Catalog>

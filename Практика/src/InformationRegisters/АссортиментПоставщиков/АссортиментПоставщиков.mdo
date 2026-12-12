@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58c8fb78-e5bb-50e4-b140-4b1aa28b7a49">
+  <producedTypes>
+    <selectionType typeId="367fb123-79ad-5eda-9196-bc4fb57ed2a1" valueTypeId="9f76b09f-ecb3-515c-9613-bd082399a36b"/>
+    <listType typeId="a5fb1326-a24b-527e-bf9d-7ef7b87d8f55" valueTypeId="384a1c7f-9050-511b-be58-ce1bfc59863c"/>
+    <managerType typeId="a6cf53b6-a03f-54e0-bb9f-7572a6caf989" valueTypeId="424338ac-7e2a-5476-af7c-493ed7dd55c3"/>
+    <recordSetType typeId="b8602a59-0b7a-570c-a2ed-b0cb5ad7c660" valueTypeId="56d3dc94-ee80-5b25-a90a-bc7ab7b38ab6"/>
+    <recordKeyType typeId="ebe77937-584b-51a6-933b-496ff0d94df5" valueTypeId="ce97411b-608b-5af7-9303-38483763bfb1"/>
+    <recordType typeId="02678e0a-fc9b-577d-9e95-10804a8685c8" valueTypeId="eddb59bf-fb81-57e8-affc-66d1c4f2c70e"/>
+    <recordManagerType typeId="0c1d0d4b-2b29-5062-a7cd-db83f51c8ecc" valueTypeId="bd790af5-36e1-5182-b004-2ff23d9fa256"/>
+  </producedTypes>
+  <name>АссортиментПоставщиков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ассортимент поставщиков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="d6c49380-c47d-5411-84e9-0e47e14ff0f8">
+    <name>МинимальнаяПартия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Минимальная Партия</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="4d5381a2-8ef9-5fb1-9ffe-ec0b6680a90c">
+    <name>Поставщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставщик</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="c17d2183-1705-50eb-984e-1709250c73e2">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

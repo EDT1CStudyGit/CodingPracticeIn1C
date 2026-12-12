@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8eb1d657-dfab-56df-859c-32aaa75578c8">
+  <producedTypes>
+    <objectType typeId="425bf4b9-a26a-5a36-8d6d-30f302cdedcb" valueTypeId="36e7e443-129f-536e-9721-d5877090f48c"/>
+    <refType typeId="86be33fb-987a-5520-a083-be6307c571b4" valueTypeId="f041e596-ae8b-5552-9142-ddcdc73dc3aa"/>
+    <selectionType typeId="6d3d0d52-2373-5c80-90fa-c11d97ac9e51" valueTypeId="d9b5501e-47e4-516f-a01d-bd19ff682612"/>
+    <listType typeId="88a646f5-56e0-516c-8a0e-76788bcb4483" valueTypeId="020e5b20-cb06-5eeb-8445-b45e2a0280ab"/>
+    <managerType typeId="fef9aee1-fed3-556a-9ce6-fa2b9cebbc68" valueTypeId="ef7d06e9-c233-5d9b-aebc-22ca34a1ef74"/>
+  </producedTypes>
+  <name>Контрагенты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контрагенты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Контрагенты.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Контрагенты.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>12</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

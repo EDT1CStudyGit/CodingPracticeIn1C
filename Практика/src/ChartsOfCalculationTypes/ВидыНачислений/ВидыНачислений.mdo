@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="66ca4c15-0471-527e-8adc-998cfd2caa90">
+  <producedTypes>
+    <objectType typeId="cb77735d-aa06-541e-a1bf-aa8ab0cd9062" valueTypeId="77673799-3e22-5b70-b6a6-127179a8b748"/>
+    <refType typeId="69f06d1d-b0b0-5eae-a8de-33c4daa31a5b" valueTypeId="fea39fa2-8e28-59c3-8106-fc8cd5afec56"/>
+    <selectionType typeId="7ada0efb-cd6c-5087-be0b-bffebadb47f5" valueTypeId="046ced2d-d0b7-5c9d-a7e6-7b031209f4bf"/>
+    <listType typeId="a04e90e3-6cf9-53a2-866a-db9d42fee4ce" valueTypeId="3746adde-b879-50a8-9a98-8f1e3ce131c4"/>
+    <managerType typeId="7badc92e-c5a7-5391-9668-691a6651168d" valueTypeId="59fba53b-faee-5215-ad2a-590bd2c33e1a"/>
+    <displacingCalculationTypesType typeId="f7799c0c-ddd2-55f2-a0dc-f238603a2f94" valueTypeId="217a0632-af8a-5cd0-8f84-1cbbfcfe0e30"/>
+    <displacingCalculationTypesRowType typeId="bee5035f-47e8-5581-9659-8c125e84bbb7" valueTypeId="11506d82-4d69-58ad-8d59-e0c2030fc341"/>
+    <baseCalculationTypesType typeId="a6c2b6dd-83dc-583e-905e-6a832c0072da" valueTypeId="86464468-c4bb-53dc-b0d2-0ab8a2150ec6"/>
+    <baseCalculationTypesRowType typeId="7ba46e2d-c571-5a6c-bad2-5f4097c3afb3" valueTypeId="e3b1b040-d62a-5c3c-bd62-8ed2375ec2a7"/>
+    <leadingCalculationTypesType typeId="4018b4a7-5a0a-5d5a-9980-525ec996a129" valueTypeId="f0491dcb-1142-5207-83d1-7d08a3a3357f"/>
+    <leadingCalculationTypesRowType typeId="c4cf8715-a0a1-529e-acca-ed61ca40ac3f" valueTypeId="a1e96f57-9b50-52b1-885a-3a99539b8456"/>
+  </producedTypes>
+  <name>ВидыНачислений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды начислений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCalculationTypes.ВидыНачислений.StandardAttribute.Description</inputByString>
+  <inputByString>ChartOfCalculationTypes.ВидыНачислений.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <choiceDataGetModeOnInputByString>Background</choiceDataGetModeOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>ActionPeriodIsBasic</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <codeLength>12</codeLength>
+  <descriptionLength>80</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <dependenceOnCalculationTypes>OnActionPeriod</dependenceOnCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.ВидыНачислений</baseCalculationTypes>
+  <actionPeriodUse>true</actionPeriodUse>
+</mdclass:ChartOfCalculationTypes>

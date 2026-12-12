@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee5d186e-bd21-5740-bf7b-be149a16114b">
+  <producedTypes>
+    <objectType typeId="e48fa8a0-4a2e-59c0-ab9f-93d324f492df" valueTypeId="d105c57d-324f-5633-85ff-bff6aa7e971c"/>
+    <refType typeId="62144e15-d363-5baa-83ac-52749e2b0f78" valueTypeId="8bccb110-197e-50b0-8f4a-75bd1222ee17"/>
+    <selectionType typeId="b72cae7e-dc0e-515e-9848-eb568b96064f" valueTypeId="d64845f5-f779-5692-8c57-5ce498e8abf8"/>
+    <listType typeId="e2e8b03b-d595-5447-8820-8bb168787ac7" valueTypeId="fd3a4870-68c0-563b-8e57-e9a63052e224"/>
+    <managerType typeId="1e8f0829-c3a6-5b29-a3f0-8d44e36fc084" valueTypeId="f4777a0a-76d7-5509-90cb-eb92f5d3cb19"/>
+  </producedTypes>
+  <name>Номенклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>12</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="bc67cc27-496d-5c33-9a07-f95daaac47fe">
+    <name>Артикул</name>
+    <synonym>
+      <key>ru</key>
+      <value>Артикул</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="04b4b1a6-1480-5b16-8b6a-b5c84a8c7048">
+    <name>ВидНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид Номенклатуры</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыНоменклатуры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+</mdclass:Catalog>

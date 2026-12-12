@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e70c7aa3-b15f-53e6-a5c2-8e81fae165b6">
+  <producedTypes>
+    <objectType typeId="0575946d-6837-5e02-a867-14d7fb998b03" valueTypeId="2b4785b8-b757-5971-a66a-5d6c9c9f5238"/>
+    <refType typeId="61b4b18a-1e91-52f4-819a-85075527ffcc" valueTypeId="e0b9a211-0fea-5365-9fac-988dc2b9286b"/>
+    <selectionType typeId="5a07796e-62b7-5a8a-93da-c95953492e1d" valueTypeId="46684ee7-2ddd-5afa-bfdb-390c59ba8cd6"/>
+    <listType typeId="e1ff656c-f01b-5e73-be63-23881d31dad1" valueTypeId="707c60ed-3514-5daf-9314-3dbbab5f751f"/>
+    <managerType typeId="b994b377-de0f-5354-bb7d-66d353a645f8" valueTypeId="07ab8e7d-6104-5286-ae0c-fcfe3d895390"/>
+  </producedTypes>
+  <name>ВидыЦен</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды цен</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыЦен.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВидыЦен.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>12</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

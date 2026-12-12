@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d24b41d2-1167-580e-83ee-d20a54dd58b2">
+  <producedTypes>
+    <managerType typeId="7755e246-5f19-5a85-8502-6e9c81169473" valueTypeId="ad079027-380a-5245-bcc3-9907f4d9c417"/>
+    <valueManagerType typeId="589d4643-5d16-5843-adc7-2bf947924cd6" valueTypeId="2267b554-dd6a-5a37-b067-30a3e1872192"/>
+    <valueKeyType typeId="884fff2b-594f-589e-99db-c848aad9c509" valueTypeId="b756ab7a-31dc-571d-af62-edc7d4bff908"/>
+  </producedTypes>
+  <name>УчебныеДанныеСозданы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учебные данные созданы</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
