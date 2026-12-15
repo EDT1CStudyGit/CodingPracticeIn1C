@@ -63,6 +63,7 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.РеализацияТоваров.Form.ФормаДокумента</defaultObjectForm>
   <realTimePosting>Deny</realTimePosting>
   <registerRecords>AccumulationRegister.ТоварыНаСкладах</registerRecords>
   <registerRecords>AccumulationRegister.Продажи</registerRecords>
@@ -94,6 +95,15 @@
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
   </attributes>
+  <forms uuid="3b7c1f88-fb2d-4e89-abbd-ca5bad5e8d92">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <tabularSections uuid="a6df7cd5-09bd-5587-b6d1-087657e0af60">
     <producedTypes>
       <objectType typeId="a4817d71-32be-5709-9df9-ad7bc7b92b1b" valueTypeId="9602615a-2bff-5c5b-b4e8-0009b2fbe202"/>
