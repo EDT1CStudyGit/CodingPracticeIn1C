@@ -43,6 +43,7 @@
   </languages>
   <subsystems>Subsystem.ТренажерЗапросов</subsystems>
   <commonModules>CommonModule.УчебныеДанныеВызовСервера</commonModules>
+  <commonModules>CommonModule.ОбщийМодульТест</commonModules>
   <constants>Constant.УчебныеДанныеСозданы</constants>
   <catalogs>Catalog.Номенклатура</catalogs>
   <catalogs>Catalog.Склады</catalogs>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="161df7a1-0140-44a9-a9fc-d6fa2fa9759c">
+  <name>ОбщийМодульТест</name>
+  <synonym>
+    <key>ru</key>
+    <value>Общий модуль тест</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>
